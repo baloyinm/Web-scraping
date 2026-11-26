@@ -1,5 +1,13 @@
 # CLAUDE.md: web-scraping
 
+## Project rules (Ntsakisi Baloyi)
+- Nothing goes to other people (email, messages, posts, pull requests to other repos) without his explicit OK.
+- No secrets, keys, personal data or real client data in git. Use environment variables.
+- Plan, test, commit: write the plan first, run the tests, commit and push, read the CI result.
+- Plan and status live in `docs/plan/DELIVERY-PLAN.md`.
+- Respect robots.txt and each site's terms. Never scrape personal data. Use `polite_scraper.PoliteFetcher` (identified user agent, rate limit) for every request.
+
+
 <!-- reuse-rule:start v1.22.0 — managed by baloyinm/Re-usable-Component/rules/reuse-rule.md; update it there, not here -->
 ## Re-usable components: check, reuse or modify, then build (Jarvis rule)
 
